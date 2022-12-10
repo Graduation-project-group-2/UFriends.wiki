@@ -12,6 +12,15 @@ Welcome to the UFriends wiki!
 
 
 ## Stack
+### 2-1. Server
+
+
+### 2-2. Chatbot
+
+
+### 2-3. Game
+
+
 
 
 ## How to use
