@@ -87,6 +87,8 @@ You don't have to ever use `eject`. The curated feature set is suitable for smal
 
 ### 2-3. Game
 
+![image](https://user-images.githubusercontent.com/88706217/207633389-2cd9e10c-b6d7-476b-aa40-881e7b81f3eb.png)
+
 #### Keys available
 Space : script skip
 Left Mouse Click : Walk
