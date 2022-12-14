@@ -71,7 +71,7 @@ You don't have to ever use `eject`. The curated feature set is suitable for smal
 - This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
 
 ### 2-2. Chatbot
-![chatbot](https://github.com/Graduation-project-group-2/UFriends/issues/11#issue-1496680627)
+<img width="727" alt="챗봇" src="https://user-images.githubusercontent.com/86233382/207616311-fce6cd40-ea95-4d48-bcff-9cb3759e9ac9.png">
 
 #### Dataset
 - AI hub 감성대화 말뭉치 
@@ -85,6 +85,7 @@ You don't have to ever use `eject`. The curated feature set is suitable for smal
 - streamlit == 1.15.1
 
 ### 2-3. Game
+
 
 
 
