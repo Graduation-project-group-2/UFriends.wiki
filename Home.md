@@ -87,7 +87,23 @@ You don't have to ever use `eject`. The curated feature set is suitable for smal
 
 ### 2-3. Game
 
+#### Keys available
+Space : script skip
+Left Mouse Click : Walk
+Right Mouse Click : Run
 
+#### Model
+- UnityChan
+- House Interior
+- Lo-Fi Music
+- Footsteps
+...
+
+#### Font
+- DungGeunMo TTF
+
+#### Package
+- yarn spinner == 2.2.3
 
 
 ## How to use
