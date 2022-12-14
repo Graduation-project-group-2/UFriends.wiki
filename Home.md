@@ -9,6 +9,7 @@ Welcome to the UFriends wiki!
 
 ## Introduction
 U-Friends is a psychological counseling chatbot that can be next to you like a friend when you are bored, lonely, or need a place to lean on
+![ui](https://user-images.githubusercontent.com/86233382/207616730-d52070e0-ac06-473e-9406-87a8fc03fcb1.png)
 
 ## Stack
 ### 2-1. Server
