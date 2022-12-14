@@ -3,7 +3,9 @@ Welcome to the UFriends wiki!
 ## Contents
 
 [1. Introduction](#introduction) 
+
 [2. Stack](#stack) 
+
 [3. How to use](#how_to_use) 
 
 
@@ -91,7 +93,9 @@ You don't have to ever use `eject`. The curated feature set is suitable for smal
 
 #### Keys available
 Space : script skip
+
 Left Mouse Click : Walk
+
 Right Mouse Click : Run
 
 #### Model
