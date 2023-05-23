@@ -85,8 +85,31 @@ You don't have to ever use `eject`. The curated feature set is suitable for smal
 #### dependency
 - python == 3.8
 - sentence-transformers == 2.2.2
-- streamlit == 1.15.1
 
+#### How to train
+##### 1. install requirements.txt
+- command
+    ```
+    pip install -r requirement.txt
+    ```
+##### 2. train the model
+* Linux / Colab
+    ```
+    !CUDA_VISIBLE_DEVICES=0 python 3-BERGPT.py --gpus 1 --train
+    ```
+* MacOS
+    ```
+    python 3-BERGPT.py --train
+    ```
+#### How to use
+* Linux / Colab
+    ```
+    !CUDA_VISIBLE_DEVICES=0 python 3-BERGPT.py --gpus 1 --chat
+    ```
+* MacOS
+    ```
+    python 3-BERGPT.py --chat
+    ```
 ### 2-3. Game
 
 ![image](https://user-images.githubusercontent.com/88706217/207633389-2cd9e10c-b6d7-476b-aa40-881e7b81f3eb.png)
